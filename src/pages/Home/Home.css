@@ -1,0 +1,73 @@
+.home {
+  max-width: 920px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+.home-hero {
+  padding: 40px 0 8px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.home-hero h1 {
+  font-size: 34px;
+  margin-top: 10px;
+}
+
+.home-subtitle {
+  color: var(--color-text-dim);
+  font-size: 15px;
+  max-width: 480px;
+  margin: 12px 0 24px;
+}
+
+.home-create {
+  display: flex;
+  gap: 10px;
+  padding-bottom: 32px;
+}
+
+.home-create input {
+  width: 280px;
+  font-size: 14px;
+}
+
+.home-empty {
+  color: var(--color-text-faint);
+  font-size: 13px;
+}
+
+.home-project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 14px;
+  margin-top: 14px;
+}
+
+.home-project-card {
+  text-align: left;
+  background: var(--color-bg-panel);
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  padding: 16px;
+  cursor: pointer;
+  color: var(--color-text);
+  font-family: inherit;
+}
+
+.home-project-card:hover {
+  border-color: var(--color-accent);
+}
+
+.home-project-name {
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.home-project-meta {
+  font-size: 11px;
+  color: var(--color-text-faint);
+  margin-top: 6px;
+}

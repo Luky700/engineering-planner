@@ -1,0 +1,86 @@
+.project-view {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.project-view-panel {
+  background: var(--color-bg-panel);
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  padding: 18px 20px;
+}
+
+.project-view-empty {
+  color: var(--color-text-faint);
+  font-size: 13px;
+  margin: 10px 0 0;
+}
+
+.project-view-list {
+  list-style: none;
+  margin: 12px 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.project-view-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 4px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.project-view-item:last-child {
+  border-bottom: none;
+}
+
+.project-view-item-name {
+  font-size: 14px;
+}
+
+.project-view-item-category {
+  font-size: 11px;
+  color: var(--color-text-faint);
+  margin-top: 2px;
+}
+
+.project-view-item-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.project-view-qty {
+  width: 52px;
+  padding: 6px 8px;
+  font-size: 13px;
+}
+
+.project-view-totals {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-top: 12px;
+}
+
+.project-view-total-value {
+  font-size: 20px;
+  color: var(--color-accent-bright);
+}
+
+.project-view-total-label {
+  font-size: 11px;
+  color: var(--color-text-faint);
+  margin-top: 4px;
+}
+
+.project-view-compat-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 12px;
+}

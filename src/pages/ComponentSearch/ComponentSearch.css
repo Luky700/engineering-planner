@@ -1,0 +1,119 @@
+.component-search {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.component-search h1 {
+  font-size: 26px;
+  margin-top: 8px;
+}
+
+.component-search-bar {
+  margin: 24px 0 28px;
+}
+
+.component-search-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+.component-search-empty {
+  color: var(--color-text-faint);
+  font-size: 13px;
+}
+
+.component-search-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(12, 17, 21, 0.7);
+  display: grid;
+  place-items: center;
+}
+
+.component-search-modal {
+  background: var(--color-bg-panel);
+  border: 1px solid var(--color-border-bright);
+  border-radius: 4px;
+  padding: 24px;
+  width: 340px;
+}
+
+.component-search-modal-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.component-search-toast {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  width: min(420px, calc(100vw - 32px));
+  overflow: hidden;
+  background: var(--color-bg-panel);
+  border: 1px solid var(--color-border-bright);
+  border-radius: 4px;
+  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.35);
+  cursor: pointer;
+  z-index: 20;
+}
+
+.component-search-toast:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+}
+
+.component-search-toast-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 14px 17px 16px;
+}
+
+.component-search-toast-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.component-search-toast-copy {
+  margin-top: 4px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--color-text-faint);
+}
+
+.component-search-toast-action {
+  flex: 0 0 auto;
+}
+
+.component-search-toast-progress {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 3px;
+  width: 100%;
+  background: var(--color-accent);
+  transform-origin: left center;
+  animation: component-search-toast-progress 5s linear forwards;
+}
+
+@keyframes component-search-toast-progress {
+  from {
+    transform: scaleX(0);
+  }
+
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@media (max-width: 560px) {
+  .component-search-toast {
+    right: 16px;
+    bottom: 16px;
+  }
+}

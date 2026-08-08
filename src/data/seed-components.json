@@ -1,0 +1,189 @@
+[
+  {
+    "id": "mot-nema17-42-40",
+    "name": "NEMA 17 Stepper Motor 42-40",
+    "category": "Motor",
+    "manufacturer": "StepperOnline",
+    "price": 12.99,
+    "purchaseUrl": "https://www.omc-stepperonline.com/nema-17",
+    "specs": {
+      "voltage": 12,
+      "current": 1.5,
+      "power": 18,
+      "rpm": 3000,
+      "torque": 45,
+      "mountingType": "NEMA 17",
+      "shaftDiameter": 5,
+      "bodyLength": 40,
+      "weight": 280
+    }
+  },
+  {
+    "id": "mot-nema23-57-76",
+    "name": "NEMA 23 Stepper Motor 57-76",
+    "category": "Motor",
+    "manufacturer": "StepperOnline",
+    "price": 24.5,
+    "purchaseUrl": "https://www.omc-stepperonline.com/nema-23",
+    "specs": {
+      "voltage": 24,
+      "current": 2.8,
+      "power": 67,
+      "rpm": 2000,
+      "torque": 125,
+      "mountingType": "NEMA 23",
+      "shaftDiameter": 6.35,
+      "bodyLength": 76,
+      "weight": 830
+    }
+  },
+  {
+    "id": "drv-a4988",
+    "name": "A4988 Stepper Driver",
+    "category": "Motor Driver",
+    "manufacturer": "Allegro",
+    "price": 2.5,
+    "purchaseUrl": "https://www.pololu.com/product/1182",
+    "specs": {
+      "inputVoltageMin": 8,
+      "inputVoltageMax": 35,
+      "outputCurrentMax": 2,
+      "logicVoltage": 5,
+      "compatibleMountingTypes": ["NEMA 17"],
+      "microstepping": true
+    }
+  },
+  {
+    "id": "drv-tb6600",
+    "name": "TB6600 Stepper Driver",
+    "category": "Motor Driver",
+    "manufacturer": "Toshiba",
+    "price": 14.99,
+    "purchaseUrl": "https://www.amazon.com/tb6600",
+    "specs": {
+      "inputVoltageMin": 9,
+      "inputVoltageMax": 42,
+      "outputCurrentMax": 4,
+      "logicVoltage": 5,
+      "compatibleMountingTypes": ["NEMA 17", "NEMA 23", "NEMA 34"],
+      "microstepping": true
+    }
+  },
+  {
+    "id": "brg-608-2rs",
+    "name": "608-2RS Ball Bearing",
+    "category": "Bearing",
+    "manufacturer": "Generic",
+    "price": 0.6,
+    "purchaseUrl": "https://www.mcmaster.com/608",
+    "specs": {
+      "innerDiameter": 8,
+      "outerDiameter": 22,
+      "width": 7,
+      "bearingType": "Ball",
+      "material": "Chrome steel"
+    }
+  },
+  {
+    "id": "brg-625-2rs",
+    "name": "625-2RS Ball Bearing",
+    "category": "Bearing",
+    "manufacturer": "Generic",
+    "price": 0.9,
+    "purchaseUrl": "https://www.mcmaster.com/625",
+    "specs": {
+      "innerDiameter": 5,
+      "outerDiameter": 16,
+      "width": 5,
+      "bearingType": "Ball",
+      "material": "Chrome steel"
+    }
+  },
+  {
+    "id": "led-12v-strip-cw",
+    "name": "12V LED Strip, Cool White",
+    "category": "LED/Lamp",
+    "manufacturer": "Generic",
+    "price": 8.99,
+    "purchaseUrl": "https://www.superbrightleds.com/12v-strip",
+    "specs": {
+      "voltage": 12,
+      "current": 0.6,
+      "colorTempK": 6000,
+      "lumens": 450,
+      "mountingType": "Screw"
+    }
+  },
+  {
+    "id": "led-5v-indicator",
+    "name": "5V LED Indicator, Red",
+    "category": "LED/Lamp",
+    "manufacturer": "Generic",
+    "price": 0.35,
+    "purchaseUrl": "https://www.digikey.com/led-indicator",
+    "specs": {
+      "voltage": 5,
+      "current": 0.02,
+      "lumens": 40,
+      "mountingType": "Panel"
+    }
+  },
+  {
+    "id": "psu-12v-5a",
+    "name": "12V 5A Switching Power Supply",
+    "category": "Power Supply",
+    "manufacturer": "MeanWell",
+    "price": 15.99,
+    "purchaseUrl": "https://www.meanwell.com/12v-5a",
+    "specs": {
+      "outputVoltage": 12,
+      "maxCurrent": 5,
+      "maxPower": 60,
+      "connectorType": "DC Barrel 5.5mm",
+      "mountingType": "Panel"
+    }
+  },
+  {
+    "id": "psu-24v-10a",
+    "name": "24V 10A Switching Power Supply",
+    "category": "Power Supply",
+    "manufacturer": "MeanWell",
+    "price": 29.99,
+    "purchaseUrl": "https://www.meanwell.com/24v-10a",
+    "specs": {
+      "outputVoltage": 24,
+      "maxCurrent": 10,
+      "maxPower": 240,
+      "connectorType": "Screw Terminal",
+      "mountingType": "DIN Rail"
+    }
+  },
+  {
+    "id": "sen-hall-a3144",
+    "name": "A3144 Hall Effect Sensor",
+    "category": "Sensor",
+    "manufacturer": "Allegro",
+    "price": 0.75,
+    "purchaseUrl": "https://www.digikey.com/a3144",
+    "specs": {
+      "voltage": 5,
+      "current": 0.009,
+      "interface": "Digital",
+      "rangeDescription": "On/off, magnetic field detection"
+    }
+  },
+  {
+    "id": "fst-m3x10-shcs",
+    "name": "M3x10 Socket Head Cap Screw",
+    "category": "Fastener",
+    "manufacturer": "Generic",
+    "price": 0.05,
+    "purchaseUrl": "https://www.mcmaster.com/m3x10",
+    "specs": {
+      "threadSize": "M3",
+      "length": 10,
+      "headType": "Socket",
+      "material": "Stainless steel"
+    }
+  }
+]

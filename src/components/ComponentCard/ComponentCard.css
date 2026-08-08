@@ -1,0 +1,108 @@
+.component-card {
+  position: relative;
+  background: var(--color-bg-panel);
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.component-card-corner {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  border: 1.5px solid var(--color-accent-dim);
+}
+
+.component-card:hover .component-card-corner {
+  border-color: var(--color-accent-bright);
+}
+
+.component-card-corner.tl {
+  top: -1px;
+  left: -1px;
+  border-right: none;
+  border-bottom: none;
+}
+.component-card-corner.tr {
+  top: -1px;
+  right: -1px;
+  border-left: none;
+  border-bottom: none;
+}
+.component-card-corner.bl {
+  bottom: -1px;
+  left: -1px;
+  border-right: none;
+  border-top: none;
+}
+.component-card-corner.br {
+  bottom: -1px;
+  right: -1px;
+  border-left: none;
+  border-top: none;
+}
+
+.component-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.component-card-price {
+  font-size: 13px;
+  color: var(--color-text-dim);
+}
+
+.component-card-name {
+  font-size: 16px;
+}
+
+.component-card-manufacturer {
+  font-size: 11px;
+  color: var(--color-text-faint);
+  margin-top: -8px;
+}
+
+.component-card-specs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px 16px;
+  margin: 4px 0 0;
+  padding-top: 12px;
+  border-top: 1px dashed var(--color-border);
+}
+
+.component-card-spec {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+}
+
+.component-card-spec dt {
+  color: var(--color-text-faint);
+}
+
+.component-card-spec dd {
+  margin: 0;
+  color: var(--color-text);
+}
+
+.component-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 6px;
+}
+
+.component-card-link {
+  font-size: 12px;
+  text-decoration: none;
+  color: var(--color-text-dim);
+}
+
+.component-card-link:hover {
+  color: var(--color-accent-bright);
+}

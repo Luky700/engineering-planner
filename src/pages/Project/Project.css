@@ -1,0 +1,29 @@
+.project-page {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.project-page-header {
+  margin-bottom: 24px;
+  position: relative;
+}
+
+.project-page-header h1 {
+  font-size: 26px;
+  margin-top: 8px;
+}
+
+.project-page-add-link {
+  position: absolute;
+  top: 6px;
+  right: 0;
+  font-size: 13px;
+  text-decoration: none;
+  color: var(--color-accent-bright);
+}
+
+.project-not-found {
+  text-align: center;
+  color: var(--color-text-dim);
+  padding: 60px 0;
+}
